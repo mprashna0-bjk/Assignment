@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 id="heading">
+JavaScript DOM
+</h1>
+
+<p id="para">
+This is a paragraph.
+</p>
+
+<button onclick="applyStyle()">
+Apply Styling
+</button>
+
+<script>
+
+function applyStyle()
+{
+document.getElementById("heading").style.color="blue";
+
+document.getElementById("para").style.backgroundColor="lightgray";
+
+document.getElementById("para").style.fontSize="20px";
+
+document.getElementById("para").style.fontWeight="bold";
+}
+
+</script>
+
+</body>
+</html>

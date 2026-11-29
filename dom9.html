@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="text" id="name" placeholder="Name">
+
+<br><br>
+
+<input type="text" id="email" placeholder="Email">
+
+<br><br>
+
+<input type="password" id="password" placeholder="Password">
+
+<br><br>
+
+<button onclick="validateForm()">
+Submit
+</button>
+
+<p id="message"></p>
+
+<script>
+
+function validateForm()
+{
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let password=document.getElementById("password").value;
+
+if(name=="" || email=="" || password=="")
+{
+document.getElementById("message").innerHTML=
+"All fields required";
+}
+else if(name.length<3)
+{
+document.getElementById("message").innerHTML=
+"Name must be at least 3 characters";
+}
+else if(!email.includes("@"))
+{
+document.getElementById("message").innerHTML=
+"Invalid Email";
+}
+else if(password.length<6)
+{
+document.getElementById("message").innerHTML=
+"Password must be 6 characters";
+}
+else
+{
+document.getElementById("message").innerHTML=
+"Registration Successful!";
+}
+}
+
+</script>
+
+</body>
+</html>

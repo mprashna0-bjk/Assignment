@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<ul id="students">
+<li>Ram</li>
+<li>Hari</li>
+<li>Sita</li>
+<li>Gita</li>
+<li>Shyam</li>
+</ul>
+
+<button onclick="removeStudent()">
+Remove Last Student
+</button>
+
+<script>
+function removeStudent()
+{
+let list =
+document.getElementById("students");
+
+if(list.lastElementChild)
+{
+list.lastElementChild.remove();
+}
+}
+</script>
+
+</body>
+</html>
